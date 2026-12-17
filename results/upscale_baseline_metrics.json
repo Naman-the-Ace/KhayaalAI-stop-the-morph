@@ -1,0 +1,43 @@
+{
+  "frames": 97,
+  "input_size": [
+    854,
+    480
+  ],
+  "output_size": [
+    1708,
+    960
+  ],
+  "fps": "24/1",
+  "processing_seconds": 28.55224840300002,
+  "face": {
+    "same_expression": {
+      "before": {
+        "pairs": 49,
+        "aligned_luma_mae": 0.0826811306554085,
+        "aligned_edge_mae": 0.008509521078979848
+      },
+      "after": {
+        "pairs": 49,
+        "aligned_luma_mae": 0.08773595352530586,
+        "aligned_edge_mae": 0.00902831280904382
+      },
+      "luma_reduction_pct": -6.113635396405536,
+      "edge_reduction_pct": -6.096603148977296
+    },
+    "all_frontal": {
+      "before": {
+        "pairs": 52,
+        "aligned_luma_mae": 0.08171255008299977,
+        "aligned_edge_mae": 0.008626268072410652
+      },
+      "after": {
+        "pairs": 52,
+        "aligned_luma_mae": 0.08660737009326296,
+        "aligned_edge_mae": 0.009143482565116831
+      },
+      "luma_reduction_pct": -5.9902915834731125,
+      "edge_reduction_pct": -5.995808249460556
+    }
+  }
+}

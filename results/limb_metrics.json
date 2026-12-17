@@ -1,0 +1,39 @@
+{
+  "frames": 97,
+  "processing_seconds": 29.954802154999925,
+  "regions": {
+    "left_glove": {
+      "before": {
+        "pairs": 6,
+        "aligned_luma_mae": 0.07245972021099413
+      },
+      "after": {
+        "pairs": 6,
+        "aligned_luma_mae": 0.03807008640670728
+      },
+      "reduction_pct": 47.46034583648447
+    },
+    "right_glove": {
+      "before": {
+        "pairs": 6,
+        "aligned_luma_mae": 0.08122864583106844
+      },
+      "after": {
+        "pairs": 6,
+        "aligned_luma_mae": 0.048745348953509106
+      },
+      "reduction_pct": 39.98995249177855
+    },
+    "leading_boot": {
+      "before": {
+        "pairs": 6,
+        "aligned_luma_mae": 0.0851298586559633
+      },
+      "after": {
+        "pairs": 6,
+        "aligned_luma_mae": 0.056647106368236645
+      },
+      "reduction_pct": 33.45800490851802
+    }
+  }
+}

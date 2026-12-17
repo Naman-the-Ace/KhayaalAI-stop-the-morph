@@ -1,0 +1,15 @@
+# Never commit the confidential challenge assets or rendered videos.
+*.mp4
+*.mov
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.zip
+clips/
+character_sheet/
+private/
+outputs/
+__pycache__/
+*.pyc
+.venv/

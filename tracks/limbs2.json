@@ -1,0 +1,266 @@
+{
+  "width": 854,
+  "height": 480,
+  "frames": 97,
+  "regions": {
+    "left_glove": [
+      {
+        "frame": 66,
+        "center": [
+          362,
+          65
+        ],
+        "half_size": [
+          20,
+          12
+        ],
+        "angle_deg": 12
+      },
+      {
+        "frame": 67,
+        "center": [
+          352,
+          61
+        ],
+        "half_size": [
+          20,
+          12
+        ],
+        "angle_deg": 12
+      },
+      {
+        "frame": 68,
+        "center": [
+          348,
+          61
+        ],
+        "half_size": [
+          20,
+          12
+        ],
+        "angle_deg": 12
+      },
+      {
+        "frame": 69,
+        "center": [
+          350,
+          54
+        ],
+        "half_size": [
+          20,
+          12
+        ],
+        "angle_deg": 13
+      },
+      {
+        "frame": 70,
+        "center": [
+          345,
+          46
+        ],
+        "half_size": [
+          20,
+          13
+        ],
+        "angle_deg": 15
+      },
+      {
+        "frame": 71,
+        "center": [
+          343,
+          44
+        ],
+        "half_size": [
+          20,
+          14
+        ],
+        "angle_deg": 16
+      },
+      {
+        "frame": 72,
+        "center": [
+          346,
+          43
+        ],
+        "half_size": [
+          20,
+          14
+        ],
+        "angle_deg": 18
+      }
+    ],
+    "right_glove": [
+      {
+        "frame": 66,
+        "center": [
+          555,
+          132
+        ],
+        "half_size": [
+          19,
+          14
+        ],
+        "angle_deg": 7
+      },
+      {
+        "frame": 67,
+        "center": [
+          560,
+          123
+        ],
+        "half_size": [
+          19,
+          14
+        ],
+        "angle_deg": 6
+      },
+      {
+        "frame": 68,
+        "center": [
+          572,
+          118
+        ],
+        "half_size": [
+          19,
+          14
+        ],
+        "angle_deg": 3
+      },
+      {
+        "frame": 69,
+        "center": [
+          592,
+          109
+        ],
+        "half_size": [
+          20,
+          14
+        ],
+        "angle_deg": 0
+      },
+      {
+        "frame": 70,
+        "center": [
+          598,
+          109
+        ],
+        "half_size": [
+          20,
+          14
+        ],
+        "angle_deg": 0
+      },
+      {
+        "frame": 71,
+        "center": [
+          618,
+          106
+        ],
+        "half_size": [
+          22,
+          14
+        ],
+        "angle_deg": 0
+      },
+      {
+        "frame": 72,
+        "center": [
+          632,
+          101
+        ],
+        "half_size": [
+          22,
+          14
+        ],
+        "angle_deg": 0
+      }
+    ],
+    "leading_boot": [
+      {
+        "frame": 66,
+        "center": [
+          322,
+          173
+        ],
+        "half_size": [
+          30,
+          22
+        ],
+        "angle_deg": -25
+      },
+      {
+        "frame": 67,
+        "center": [
+          319,
+          178
+        ],
+        "half_size": [
+          30,
+          22
+        ],
+        "angle_deg": -25
+      },
+      {
+        "frame": 68,
+        "center": [
+          314,
+          179
+        ],
+        "half_size": [
+          30,
+          22
+        ],
+        "angle_deg": -20
+      },
+      {
+        "frame": 69,
+        "center": [
+          322,
+          184
+        ],
+        "half_size": [
+          30,
+          23
+        ],
+        "angle_deg": -20
+      },
+      {
+        "frame": 70,
+        "center": [
+          337,
+          199
+        ],
+        "half_size": [
+          27,
+          25
+        ],
+        "angle_deg": -5
+      },
+      {
+        "frame": 71,
+        "center": [
+          346,
+          222
+        ],
+        "half_size": [
+          25,
+          29
+        ],
+        "angle_deg": 0
+      },
+      {
+        "frame": 72,
+        "center": [
+          350,
+          231
+        ],
+        "half_size": [
+          24,
+          30
+        ],
+        "angle_deg": 0
+      }
+    ]
+  },
+  "input_sha256": "ca3da1790affa58e69bc2e5c9533168159b9bdde2305fea9acaa235fa432b617"
+}
